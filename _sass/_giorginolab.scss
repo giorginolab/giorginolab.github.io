@@ -1,9 +1,38 @@
-// GiorginoLab look: Inter text, deep-green accents, warm off-white surfaces,
+// GiorginoLab look: TeX Gyre Heros text, deep-green accents, warm off-white surfaces,
 // sticky top navigation with pill links, left-aligned titles, automatic dark mode.
 // Everything site-specific lives in this file; al-folio partials stay untouched.
 
+@font-face {
+  font-family: "TeX Gyre Heros";
+  src: url("/assets/fonts/texgyreheros-regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TeX Gyre Heros";
+  src: url("/assets/fonts/texgyreheros-bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TeX Gyre Heros";
+  src: url("/assets/fonts/texgyreheros-italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TeX Gyre Heros";
+  src: url("/assets/fonts/texgyreheros-bolditalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
 $gl-sans:
-  "Inter",
+  "TeX Gyre Heros",
   system-ui,
   -apple-system,
   "Segoe UI",

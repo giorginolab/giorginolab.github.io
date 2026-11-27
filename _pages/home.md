@@ -51,4 +51,4 @@ More on the [research page]({{ '/research/' | relative_url }}).
 
 - E-mail: _first name dot last name_ at cnr.it
 - Department of Biosciences, University of Milan, Via Celoria 26, 20133 Milan, Italy
-- [Publications]({{ '/publications/' | relative_url }}) · [Google Scholar](http://scholar.google.it/citations?user=6uFYeoAAAAAJ) · [GitHub](https://github.com/giorginolab) · [Mastodon](https://mstdn.science/web/@giorginolab)
+- [Publications]({{ '/publications/' | relative_url }}) · [Google Scholar](http://scholar.google.it/citations?user=6uFYeoAAAAAJ) · [GitHub](https://github.com/giorginolab) · [Mastodon](https://mstdn.science/web/@giorginolab) · [Bluesky](https://bsky.app/profile/giorginolab.it)

@@ -28,12 +28,11 @@ The group includes the PI, yours truly, and students with a passion for AI, comp
 - ORCID: 0000-0001-6449-0596; ResearcherID: H-1866-2011 (if you are into curating such proprietary databases)
 - Abilitazione a professore II fascia: 09/G2 Bioingegneria (ASN 2016)
 - Abilitazione a professore II fascia: 03/D1 Chimica e Tecnologie Farmaceutiche, Tossicologiche e Nutraceutico-Alimentari (ASN 2021)
-- I am not on Facebook, Instagram, etc. [See why](https://web.archive.org/web/20240329064537/https://www.theonion.com/cias-facebook-program-dramatically-cut-agencys-costs-1819594988). (Warning: satire)
-- On Mastodon: [@giorginolab@mstdn.science](https://mstdn.science/web/@giorginolab)
+- On Mastodon: [@giorginolab@mstdn.science](https://mstdn.science/web/@giorginolab) and on [Bluesky](https://bsky.app/profile/giorginolab.it)
 
 ## Where we work
 
-We are located in the Department of Biosciences of the University of Milan. Due to the nature of computational work, we collaborate both in person and online.
+We are grateful to the Department of Biosciences of the University of Milan for hosting us. Due to the nature of computational work, we collaborate both in person and online.
 
 ## Joining
 

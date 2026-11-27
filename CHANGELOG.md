@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-27
+
+- Switch the site font from Inter to self-hosted TeX Gyre Heros. Intermediate weights now render as regular or bold.
+
+## 2026-11-26
+
+- Publish news about the IBF seminar by Alejandro Peralta García.
+- Remove the abstract badge from the publication list.
+
 ## 2026-11-21
 
 - Serve responsive WebP images with JPEG fallbacks on Home, Research, and The group. Fit the group photo within the content column on narrow screens.

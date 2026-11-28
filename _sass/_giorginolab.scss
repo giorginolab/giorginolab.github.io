@@ -454,6 +454,9 @@ html[data-theme="dark"] footer .gl-footer-row {
   grid-template-columns: repeat(4, 1fr);
   gap: 6px;
   margin: 0 0 0.4rem;
+  > a {
+    display: contents;
+  }
   figure {
     margin: 0;
     position: relative;

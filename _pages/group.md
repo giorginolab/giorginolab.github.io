@@ -15,7 +15,7 @@ The group includes the PI, yours truly, and students with a passion for AI, comp
 - [Toni Giorgino](#principal-investigator), principal investigator (CNR-IBF).
 - Fabrian Behrens.
 
-## Principal investigator
+## Principal Investigator
 
 {% include figure.liquid path="assets/img/self-teide-small.jpg" original_width=170 figure_class="gl-group-portrait" alt="Toni Giorgino" sizes="160px" caption="The PI in 2004..." %}
 
@@ -34,9 +34,11 @@ The group includes the PI, yours truly, and students with a passion for AI, comp
 
 We are grateful to the Department of Biosciences of the University of Milan for hosting us. Due to the nature of computational work, we collaborate both in person and online.
 
-## Joining
+## Courses
 
-Interested in joining? See [Join us]({{ '/join/' | relative_url }}) for thesis topics, positions and how to apply.
+T. Giorgino holds part of the course [Artificial Intelligence in Quantitative Biology](https://www.unimi.it/it/corsi/insegnamenti-dei-corsi-di-laurea/2027/artificial-intelligence-quantitative-biology-0) in the [Master's degree in Quantitative Biology](https://www.unimi.it/it/corsi/laurea-magistrale/quantitative-biology) at the University of Milan.
+
+{% include figure.liquid path="assets/img/Quantitative_Biology_Seminar_Banner.png" original_width=3600 alt="Quantitative Biology seminar banner" sizes="(max-width: 800px) 100vw, 800px" %}
 
 ## Alumni
 
